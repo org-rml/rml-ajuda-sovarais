@@ -22,12 +22,17 @@ As visitas que aparecem no app são as que têm aquele usuário no campo **Técn
 
 ## 2. Instalar no celular
 
-O app não fica na Play Store: ele é baixado direto do site da empresa.
+O app não fica na Play Store e o arquivo não é público: só baixa quem entra no sistema.
 
-1. No celular do técnico, abra o link de instalação que o escritório enviar (ele termina em `.apk`).
-2. Toque em **Baixar** e depois em **Abrir**.
-3. Na primeira vez, o Android pede para **permitir instalar apps desta fonte**. Permita e volte.
-4. Toque em **Instalar**.
+1. No computador, entre no sistema e vá em **Configurações › Dados da empresa**, aba **App de rota**.
+2. Clique em <span class="botao">Baixar o app (APK)</span>. O cartão mostra a versão e o que mudou.
+3. Mande o arquivo `.apk` para o celular do técnico (WhatsApp ou cabo USB) e abra no celular.
+4. Na primeira vez, o Android pede para **permitir instalar apps desta fonte**. Permita e volte.
+5. Toque em **Instalar**.
+
+::: tip Atualizações
+Depois de instalado, o próprio app avisa quando há versão nova e se atualiza. Não precisa baixar de novo.
+:::
 
 ::: warning Só Android
 O app funciona em celulares Android. Não há versão para iPhone.
