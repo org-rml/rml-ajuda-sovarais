@@ -28,7 +28,7 @@ No menu lateral, acesse **Cadastros › Usuários**. A tela tem as abas **Criar*
 | Campo | Obrigatório | Para que serve |
 |---|---|---|
 | **Nome completo** | Sim | Nome da pessoa, com pelo menos 3 letras. |
-| **Perfil** | Sim | **Administrador**, **Gerente** ou **Vendedor**. O perfil define as permissões padrão. |
+| **Perfil** | Sim | **Administrador**, **Gerente**, **Vendedor** ou **Técnico**. O perfil define as permissões padrão. O **Técnico** só usa o [app do técnico](../app-tecnico/), não as telas da web. |
 
 **Acesso**
 

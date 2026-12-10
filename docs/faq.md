@@ -20,6 +20,23 @@ Sim, no computador. Escolha o dia no topo da agenda e arraste o pedido de **Prec
 ### A agenda ficou em "Carregando..." ou disse que demorou demais. O que faço?
 Clique em **Tentar de novo**. Se a busca demorar mais de 20 segundos, a agenda para de esperar e mostra esse botão. Se continuar acontecendo, confira a internet e avise o responsável pelo sistema, dizendo o horário em que aconteceu.
 
+## App do técnico
+
+### Como instalo o app no celular do técnico?
+Abra no celular o link de instalação enviado pelo escritório, permita instalar apps dessa fonte e toque em **Instalar**. Veja [App do técnico](./app-tecnico/#_2-instalar-no-celular).
+
+### Uma visita não aparece no app do técnico. Por quê?
+O app mostra as visitas do dia em que ele é o **Técnico da visita**. Confira esse campo no pedido e peça para o técnico tocar no botão de atualizar.
+
+### O técnico relatou a visita. Já está concluída?
+Ainda não. O relato fica em **Aguardando confirmação** na agenda até alguém do escritório clicar em **Confirmar**. Veja [Relatos e avisos do técnico](./agenda/relatos-do-tecnico).
+
+### Mudei uma visita. O técnico ficou sabendo?
+O celular dele recebe **Sua rota mudou** na hora. O cartão da visita mostra **Técnico avisado**; se passar 10 minutos sem ele confirmar, aparece **Técnico ainda não viu a mudança**. Veja [Avisos de mudança na rota](./agenda/relatos-do-tecnico#_3-avisos-de-mudanca-na-rota).
+
+### Como atualizo o app?
+Quando há versão nova, o próprio app mostra **Versão nova do app** no topo da rota. Toque em **Atualizar** e depois em **Instalar**. Veja [Atualizar o app](./app-tecnico/#_4-atualizar-o-app).
+
 ## Pedidos
 
 ### Qual campo sai no pedido impresso?

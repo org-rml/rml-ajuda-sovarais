@@ -49,6 +49,7 @@ O texto de **Detalhes do serviço** sai no pedido impresso, no campo **Observaç
 
 | Campo | Para que serve |
 |---|---|
+| **Técnico da visita** | Quem vai ao cliente. A visita aparece no [app do técnico](../app-tecnico/) dessa pessoa. Fica no topo deste passo. Em branco, o sistema usa quem está cadastrando. |
 | **Dia da visita** | Dia em que o técnico vai ao cliente. Os atalhos **Hoje**, **Amanhã** e **A combinar** preenchem rápido. |
 | **Horário** | Opcional. Ajuda a montar a rota do dia. |
 | **Sugerir melhor dia** | Mostra dias em que já há visitas perto do endereço do cliente. Aparece para quem tem essa permissão. |

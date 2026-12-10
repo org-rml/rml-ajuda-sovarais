@@ -18,6 +18,10 @@ features:
     title: Agenda
     details: Visitas do dia, como dar baixa, o que precisa de atenção, rota e impressão.
     link: /agenda/
+  - icon: 📱
+    title: App do técnico
+    details: Rota no celular, navegação, chegada, relato da visita e avisos de mudança.
+    link: /app-tecnico/
   - icon: 📝
     title: Pedidos
     details: Cadastrar, consultar, acompanhar o andamento e lembrar de ligar para o cliente.

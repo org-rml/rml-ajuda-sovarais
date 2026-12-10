@@ -32,7 +32,15 @@ export default defineConfig({
           { text: 'Dar baixa em uma visita', link: '/agenda/dar-baixa' },
           { text: 'Precisa de atenção', link: '/agenda/precisa-de-atencao' },
           { text: 'Organizar a rota do dia', link: '/agenda/rota-do-dia' },
+          { text: 'Relatos e avisos do técnico', link: '/agenda/relatos-do-tecnico' },
           { text: 'Imprimir os pedidos do dia', link: '/agenda/imprimir' },
+        ],
+      },
+      {
+        text: 'App do técnico',
+        items: [
+          { text: 'Instalar e entrar', link: '/app-tecnico/' },
+          { text: 'O dia do técnico no app', link: '/app-tecnico/dia-a-dia' },
         ],
       },
       {

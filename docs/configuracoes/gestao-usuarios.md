@@ -17,7 +17,7 @@ No menu lateral, acesse **Configurações › Gestão de usuários**.
 
 ## 1. Escolher o colaborador
 
-Em **Selecionar Colaborador**, escolha o usuário. A tela mostra as permissões dele, a partir do perfil (Administrador, Gerente ou Vendedor).
+Em **Selecionar Colaborador**, escolha o usuário. A tela mostra as permissões dele, a partir do perfil (Administrador, Gerente, Vendedor ou Técnico). A permissão **App do técnico** libera o [app do técnico](../app-tecnico/) para o usuário.
 
 ## 2. Privacidade dos clientes
 

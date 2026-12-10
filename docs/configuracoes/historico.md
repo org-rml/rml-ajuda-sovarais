@@ -25,3 +25,17 @@ Os quadros no topo mostram o total de registros, criações, edições e exclus�
 Cada linha traz a hora, quem fez, o que foi alterado e uma etiqueta (**Criou**, **Editou** ou **Excluiu**). Nas edições, a tabela mostra cada **campo** com o valor **antes** (riscado) e **depois**.
 
 Os registros ficam agrupados por dia, do mais recente para o mais antigo.
+
+## Caminho do técnico
+
+O que o técnico faz pelo [app do técnico](../app-tecnico/dia-a-dia) aparece com a etiqueta **Técnico**, já com o resumo na linha:
+
+| Na linha | Quando |
+|---|---|
+| *A caminho desde 08:05* | O técnico saiu para o cliente. |
+| *Em andamento · chegou às 08:31 · 26 min de trajeto* | Ele tocou em **Cheguei**. |
+| *Feito às 09:20 · Pix · 49 min no cliente* | Ele relatou que o serviço foi feito. |
+| *Não feito às 10:00 · O cliente não estava* | Ele relatou que não foi feito. |
+| *Chegada desfeita às 10:05* | Ele desfez a chegada. |
+
+Abra a linha para ver o antes e o depois.
