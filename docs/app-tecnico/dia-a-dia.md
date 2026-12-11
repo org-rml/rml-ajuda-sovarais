@@ -8,9 +8,10 @@ Passo a passo do técnico com o **Sóvarais Rota**, do começo ao fim do dia. Pa
 2. [Iniciar a rota](#_2-iniciar-a-rota)
 3. [Navegar até o cliente](#_3-navegar-ate-o-cliente)
 4. [Chegar e contar como foi](#_4-chegar-e-contar-como-foi)
-5. [Quando o escritório muda a rota](#_5-quando-o-escritorio-muda-a-rota)
-6. [Encerrar a rota](#_6-encerrar-a-rota)
-7. [Sem internet](#_7-sem-internet)
+5. [Ajustar a posição do cliente](#_5-ajustar-a-posicao-do-cliente)
+6. [Quando o escritório muda a rota](#_6-quando-o-escritorio-muda-a-rota)
+7. [Encerrar a rota](#_7-encerrar-a-rota)
+8. [Sem internet](#_8-sem-internet)
 
 ## 1. Rota de hoje
 
@@ -57,7 +58,21 @@ O relato vai para a agenda do escritório, que confere e confirma. Veja [Relatos
 Toque em **Ainda não cheguei (desfazer)** para voltar a visita para a rota.
 :::
 
-## 5. Quando o escritório muda a rota
+## 5. Ajustar a posição do cliente
+
+Às vezes o endereço está certo, mas o pino do mapa fica na casa errada. Quem está na porta corrige:
+
+1. Na tela da visita, toque em <span class="botao">Ajustar posição no mapa</span>. Numa visita em **Sem ponto no mapa**, toque em <span class="botao">Marcar no mapa</span>.
+2. Arraste o mapa até o pino ficar na porta do cliente, ou toque em <span class="botao">Usar onde estou</span>.
+3. Toque em <span class="botao">Confirmar posição</span>. Se o lugar novo ficar a mais de 2 km do antigo, o app pergunta antes.
+
+A posição nova vale na hora para a rota, para o **Cheguei** e para o Waze ou o Google Maps, e também para os próximos pedidos do mesmo endereço. Na agenda, o histórico do pedido mostra quem ajustou e quando.
+
+- Sem internet, o ajuste fica guardado e vai sozinho quando o sinal voltar.
+- Uma visita de **Sem ponto no mapa** entra na rota depois que o ajuste chega ao escritório.
+- Se a navegação já estiver aberta, ela usa o lugar novo na próxima vez que for aberta.
+
+## 6. Quando o escritório muda a rota
 
 Se o escritório muda uma visita de hoje ou de amanhã (horário, endereço, outro técnico, cancelamento ou visita nova), o celular avisa na hora:
 
@@ -68,14 +83,14 @@ Se o escritório muda uma visita de hoje ou de amanhã (horário, endereço, out
 
 Toque em <span class="botao">Ciente</span> para confirmar. O escritório vê na agenda que o técnico viu a mudança.
 
-## 6. Encerrar a rota
+## 7. Encerrar a rota
 
 No fim do dia, toque em **Encerrar rota** no app (ou na notificação **Rota em andamento**). O escritório para de ver a posição do técnico.
 
-## 7. Sem internet
+## 8. Sem internet
 
 O app funciona sem sinal:
 
 - A rota fica salva no celular (aparece o aviso **Sem internet: mostrando a rota salva no aparelho**).
-- Chegadas, relatos e confirmações ficam guardados e vão sozinhos quando o sinal voltar. O topo mostra quantos envios estão aguardando.
+- Chegadas, relatos, confirmações e ajustes de posição ficam guardados e vão sozinhos quando o sinal voltar. O topo mostra quantos envios estão aguardando.
 - Se o escritório não aceitar um envio (por exemplo, o pedido foi excluído), aparece **O escritório não aceitou um envio** com o motivo.

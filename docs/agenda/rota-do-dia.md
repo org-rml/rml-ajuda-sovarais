@@ -26,7 +26,7 @@ O sistema calcula a ordem das visitas que faz o técnico rodar menos e mostra tu
 ## 3. Ajustar a rota
 
 - **Testar outra ordem:** arraste uma visita na lista (ou use as setinhas ao lado dela). O sistema recalcula a distância e o tempo.
-- **Endereço no lugar errado:** clique em **Local errado? Procurar de novo** ou arraste o pino no mapa até o ponto certo.
+- **Endereço no lugar errado:** clique em **Local errado? Procurar de novo** ou arraste o pino no mapa até o ponto certo. O técnico também pode marcar pelo app, na porta do cliente (veja [O dia do técnico no app](../app-tecnico/dia-a-dia#_5-ajustar-a-posicao-do-cliente)). O histórico do pedido mostra quem marcou.
 - **Recalcular:** refaz a melhor ordem a partir do zero.
 
 ::: warning Atenção
