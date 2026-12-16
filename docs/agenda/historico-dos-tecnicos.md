@@ -1,6 +1,6 @@
 # Histórico dos técnicos
 
-Mostra o dia de cada técnico na ordem em que aconteceu: início da rota, visitas, almoço e fim da rota. Abra pelo menu, em **Histórico dos técnicos**.
+Mostra o dia de cada técnico na ordem em que aconteceu: início da rota, visitas, almoço e fim da rota. Abra pelo menu, em **Histórico dos técnicos**. Para usar a tela, o usuário precisa da permissão **Histórico dos técnicos**, em [Gestão de usuários](../configuracoes/gestao-usuarios). Ela já vem ligada para Administrador e Gerente.
 
 **Neste artigo, você vai ver:**
 
