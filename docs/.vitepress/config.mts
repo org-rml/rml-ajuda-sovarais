@@ -42,6 +42,7 @@ export default defineConfig({
         items: [
           { text: 'Instalar e entrar', link: '/app-tecnico/' },
           { text: 'O dia do técnico no app', link: '/app-tecnico/dia-a-dia' },
+          { text: 'Acompanhar os técnicos', link: '/app-tecnico/acompanhar' },
         ],
       },
       {

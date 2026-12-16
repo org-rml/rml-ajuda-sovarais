@@ -9,7 +9,7 @@ O **Sóvarais Rota** é o aplicativo de celular (Android) do técnico. Nele o t�
 3. [Primeira vez no app](#_3-primeira-vez-no-app)
 4. [Atualizar o app](#_4-atualizar-o-app)
 
-Para o uso no dia a dia, veja [O dia do técnico no app](./dia-a-dia).
+Para o uso no dia a dia, veja [O dia do técnico no app](./dia-a-dia). Administrador e gerente acompanham os técnicos pelo app: veja [Acompanhar os técnicos](./acompanhar).
 
 ## 1. Quem pode usar
 
