@@ -32,6 +32,7 @@ export default defineConfig({
           { text: 'Dar baixa em uma visita', link: '/agenda/dar-baixa' },
           { text: 'Precisa de atenção', link: '/agenda/precisa-de-atencao' },
           { text: 'Organizar a rota do dia', link: '/agenda/rota-do-dia' },
+          { text: 'Histórico dos técnicos', link: '/agenda/historico-dos-tecnicos' },
           { text: 'Relatos e avisos do técnico', link: '/agenda/relatos-do-tecnico' },
           { text: 'Imprimir os pedidos do dia', link: '/agenda/imprimir' },
         ],

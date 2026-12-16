@@ -10,8 +10,10 @@ Passo a passo do técnico com o **Sóvarais Rota**, do começo ao fim do dia. Pa
 4. [Chegar e contar como foi](#_4-chegar-e-contar-como-foi)
 5. [Ajustar a posição do cliente](#_5-ajustar-a-posicao-do-cliente)
 6. [Quando o escritório muda a rota](#_6-quando-o-escritorio-muda-a-rota)
-7. [Encerrar a rota](#_7-encerrar-a-rota)
-8. [Sem internet](#_8-sem-internet)
+7. [Pausa para almoço](#_7-pausa-para-almoco)
+8. [Encerrar a rota](#_8-encerrar-a-rota)
+9. [Sem internet](#_9-sem-internet)
+10. [O menu do app](#_10-o-menu-do-app)
 
 ## 1. Rota de hoje
 
@@ -29,6 +31,7 @@ Toque em **Iniciar rota** ao sair para as visitas.
 
 - Aparece a notificação **Rota em andamento**: o escritório passa a ver onde o técnico está, no mapa da rota do dia.
 - A rota para sozinha na última visita ou às 20h.
+- Esqueceu de tocar em **Iniciar rota**? Ela começa sozinha quando o técnico toca em **Navegar**, **Cheguei** ou **Pausa para almoço**. Ao abrir o app num dia com visitas, o app também pergunta se quer iniciar.
 
 ## 3. Navegar até o cliente
 
@@ -83,14 +86,37 @@ Se o escritório muda uma visita de hoje ou de amanhã (horário, endereço, out
 
 Toque em <span class="botao">Ciente</span> para confirmar. O escritório vê na agenda que o técnico viu a mudança.
 
-## 7. Encerrar a rota
+## 7. Pausa para almoço
+
+Na hora do almoço, toque em <span class="botao">Pausa para almoço</span>, na parte de baixo da tela.
+
+1. Abre um painel com o horário de saída. Toque em **Confirmar saída** (ou **Cancelar**, se tocou sem querer).
+2. A tela mostra **Em almoço**, com o tempo correndo e a hora em que saiu.
+3. Na volta, toque em <span class="botao">Voltar do almoço</span>. As visitas voltam a aparecer normalmente.
+
+- É uma pausa de almoço por dia. Depois da volta, a barra mostra **Almoço registrado** com os horários.
+- Voltou em menos de 2 minutos? O app entende que foi sem querer e descarta a pausa.
+- Se a rota encerrar com o técnico ainda no almoço, a pausa fecha ali e aparece para o escritório como **Sem volta registrada**.
+- O escritório vê o almoço no [Histórico dos técnicos](../agenda/historico-dos-tecnicos).
+
+## 8. Encerrar a rota
 
 No fim do dia, toque em **Encerrar rota** no app (ou na notificação **Rota em andamento**). O escritório para de ver a posição do técnico.
 
-## 8. Sem internet
+## 9. Sem internet
 
 O app funciona sem sinal:
 
 - A rota fica salva no celular (aparece o aviso **Sem internet: mostrando a rota salva no aparelho**).
 - Chegadas, relatos, confirmações e ajustes de posição ficam guardados e vão sozinhos quando o sinal voltar. O topo mostra quantos envios estão aguardando.
 - Se o escritório não aceitar um envio (por exemplo, o pedido foi excluído), aparece **O escritório não aceitou um envio** com o motivo.
+
+## 10. O menu do app
+
+O botão ☰, ao lado do logo, abre o menu:
+
+- **Minha rota**: volta para a rota de hoje.
+- **Acompanhar**: só para gerente e administrador. O técnico não vê esse item.
+- **Minhas pausas de hoje**: mostra o almoço registrado no dia.
+- **Modo escuro**: liga e desliga o tema escuro.
+- **Central de Ajuda** e **Sair**. Embaixo aparece a versão do app.
